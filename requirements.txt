@@ -1,0 +1,4 @@
+anthropic>=0.42.0
+python-nmap>=0.7.1
+langsmith>=0.3.0
+python-dotenv>=1.0.0
